@@ -1,8 +1,0 @@
-
-print("Hello World!")
-
-message = "Hello, World!"
-if message: #Kein Datentyp festlegen müssen(dynamic typing)
- print(message)
-else:
- print("We'll never be there.")   #Kommentare (nur einzeilig)
